@@ -25,7 +25,7 @@
   "author": "",
   "license": "UNLICENSED",
   "dependencies": {
-    "@fadlee/pocketbase-bin": "1.0.1"
+    "@fadlee/pocketbase-bin": "1.1.0"
   },
   "overrides": {
     "adm-zip": "0.6.1"
